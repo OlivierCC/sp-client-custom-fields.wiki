@@ -35,7 +35,7 @@ this.onPropertyChange = this.onPropertyChange.bind(this);
 4) Create a new property for your web part normally as a collection of IPropertyFieldPeople.
 For this example, the property is called 'people':
 ```javascript
-import { IPropertyFieldPeople } from './controls/PropertyFieldPeoplePicker';
+import { IPropertyFieldPeople } from 'sp-client-custom-fields/lib/PropertyFieldPeoplePicker';
 
 export interface ICustomFieldsWebPartWebPartProps {
   people: IPropertyFieldPeople[];
