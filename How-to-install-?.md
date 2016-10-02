@@ -18,3 +18,42 @@ gulp
 
 **You are now ready to use a custom property field in your web part!** It's really easy to add a custom property field in your project, you can read any property documentation bellow to view how to do that.
 
+For example to use the DatePicker control, open your web part file (for example `MyWebPart.ts`), import the custom field:
+```javascript
+import { PropertyFieldDatePicker } from 'sp-client-custom-fields/lib/PropertyFieldDatePicker';
+```
+In your web part constructor, bind the onPropertyChange method:
+```javascript
+this.onPropertyChange = this.onPropertyChange.bind(this);
+```
+Create a new property for your web part normally of type string. For this example, the property is called 'date'
+
+Add a PropertyFieldDatePicker in your Web Part properties to map on this property:
+```javascript
+protected get propertyPaneSettings(): IPropertyPaneSettings {
+    return {
+      pages: [
+        {
+          header: {
+            description: strings.PropertyPaneDescription
+          },
+          groups: [
+            {
+              groupName: strings.BasicGroupName,
+              groupFields: [
+                PropertyPaneTextField('description', {
+                  label: strings.DescriptionFieldLabel
+                }),
+                PropertyFieldDatePicker('date', {
+                  label: strings.DateFieldLabel,
+                  initialDate: this.properties.date,
+                  onPropertyChange: this.onPropertyChange
+                })
+              ]
+            }
+          ]
+        }
+      ]
+    };
+```
+
