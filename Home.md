@@ -6,6 +6,14 @@ This library is a kit of **19+ components** to customize SPFx web parts custom f
 
 This kit includes Web Part property fields as **PropertyFieldDatePicker**, **PropertyFieldDateTimePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**, **PropertyFieldDisplayMode**,  **PropertyFieldCustomList**, **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPListQuery**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker**. These controls are based on the Office UI Fabric framework and React. You can use these custom fields to your own client side Web Parts. 
 
+# Build and run this sample in the SharePoint workbench
+
+To install this library is your project, execute this command in your WebPart's folder:
+```bash
+npm i --save sp-client-custom-fields
+```
+Open your file 'config/config.json', and add the following lines:
+
 # Overview
 
 ![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Overview.gif)
@@ -36,19 +44,6 @@ Custom Field | Description |  Overview
 [PropertyFieldPhoneNumber](/OlivierCC/sp-client-custom-fields/wiki/PropertyFieldPhoneNumber)|  Custom field to select a phone number with a masked control based on phone numbers international formats. | ![PropertyFieldPhoneNumber](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewPhoneNumber.png)
 [PropertyFieldMaskedInput](/OlivierCC/sp-client-custom-fields/wiki/PropertyFieldMaskedInput)| Custom field to add a text input with a specified masked based on regexp. | ![PropertyFieldMaskedInput](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewMaskedInput.png)
 [PropertyFieldMapPicker](/OlivierCC/sp-client-custom-fields/wiki/PropertyFieldMapPicker)| Custom field to add a gps localisation with map preview. | ![PropertyFieldMapPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewMapPicker.png)
-
-
-# Build and run this sample in the SharePoint workbench
-
-```bash
-git clone the repo
-npm i
-tsd install
-gulp serve
-```
-
-If you need more information about to develop SharePoint Framework client side web part, deploy and test it on your workbench
-station, you can consult the following tutorial: https://github.com/SharePoint/sp-dev-docs/wiki/Setup-SharePoint-Tenant
 
 # The MIT License (MIT)
 
