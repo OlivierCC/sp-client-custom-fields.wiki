@@ -19,8 +19,15 @@ Open your file `'config/config.json'`, and add the following lines in the **exte
 }
 "localizedResources": {
     "sp-client-custom-fields/strings": "../node_modules/sp-client-custom-fields/lib/loc/{locale}.js"
-  }
+}
 ```
+Execute gulp
+```bash
+gulp
+```
+
+You are now ready to use a custom property field in your web part. 
+
 # Overview
 
 ![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Overview.gif)
