@@ -1,6 +1,6 @@
 This sample shows how to include a Password custom field in your client side web part for SPFx:
 
-![PropertyFieldPassword](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldPassword.gif)
+![PropertyFieldPassword](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldPassword.gif)
 
 ## How to use this custom field in your project
 
