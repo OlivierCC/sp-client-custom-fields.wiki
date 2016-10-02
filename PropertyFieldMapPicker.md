@@ -1,4 +1,4 @@
-This sample shows how to include a Map Picker custom field in your client side web part for SPFx. With this field, you can edit a point with a longitude and a latittude input control. You can also Click on a globe button to get the current user location. You can also preview the selected location with a map preview provided by Bing Map. This sample uses [react-cartographer](https://github.com/yahoo/react-cartographer) to display the map.
+This control insert a Map Picker property field in your client side web part for SPFx. With this field, you can edit a point with a longitude and a latittude input control. You can also Click on a globe button to get the current user location. You can also preview the selected location with a map preview provided by Bing Map. This sample uses [react-cartographer](https://github.com/yahoo/react-cartographer) to display the map.
 
 ![PropertyFieldMapPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldMapPicker.gif)
 
