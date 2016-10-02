@@ -26,12 +26,7 @@ Execute gulp in the command line
 gulp
 ```
 
-You are now ready to use a custom property field in your web part. It's really easy to add a custom property field in your project, you can read any property documentation to view how to do that. For example, if you need to use the PropertyFieldDatePicker, you need to:
-1. Defines the import
-```
-import { PropertyFieldDatePicker } from 'sp-client-custom-fields/lib/PropertyFieldDatePicker';
-```
-
+You are now ready to use a custom property field in your web part. It's really easy to add a custom property field in your project, you can read any property documentation bellow to view how to do that. 
 
 # Overview
 
