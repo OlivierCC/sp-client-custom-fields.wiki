@@ -1,6 +1,6 @@
 This sample shows how to include a Font Size Picker custom field in your client side web part for SPFx:
 
-![PropertyFieldFontSizePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldFontSizePicker.gif)
+![PropertyFieldFontSizePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldFontSizePicker.gif)
 
 ## How to use this custom field in your project
 
