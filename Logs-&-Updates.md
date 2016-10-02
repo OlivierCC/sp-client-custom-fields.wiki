@@ -2,6 +2,7 @@
 
 Date | Description |  Owner
 ------------ | ----------- | -----------
+10-02-2016  | 0.9.7 npm package release | @OlivierC
 09-29-2016  | List Query custom field added | @OlivierC
 09-27-2016  | Update to Drop 4 | @OlivierC
 09-22-2016  | Custom List custom field added | @OlivierC
