@@ -12,7 +12,14 @@ To install this library is your project, execute this command in your WebPart's 
 ```bash
 npm i --save sp-client-custom-fields
 ```
-Open your file 'config/config.json', and add the following lines:
+Open your file `'config/config.json'`, and add the following lines:
+```
+"externals": {
+    ...,
+   "sp-client-custom-fields": "node_modules/sp-client-custom-fields/dist/sp-client-custom-fields.bundle.js",
+   ...
+}
+```
 
 # Overview
 
