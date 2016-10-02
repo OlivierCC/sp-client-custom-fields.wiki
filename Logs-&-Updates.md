@@ -1,0 +1,12 @@
+#Updates Log
+
+Date | Description |  Owner
+------------ | ----------- | -----------
+09-29-2016  | List Query custom field added | @OlivierC
+09-27-2016  | Update to Drop 4 | @OlivierC
+09-22-2016  | Custom List custom field added | @OlivierC
+09-19-2016  | Date Time custom field added | @OlivierC
+09-18-2016  | Display Mode custom field added | @OlivierC
+09-18-2016  | Document Picker field added | @OlivierC
+09-17-2016  | Icon Picker field added | @OlivierC
+09-16-2016  | Picture Picker field added | @OlivierC
