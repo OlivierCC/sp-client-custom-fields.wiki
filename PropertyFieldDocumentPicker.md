@@ -1,6 +1,6 @@
 This sample shows how to include a Document Picker custom field in your client side web part for SPFx. This custom field will open a file browser to select docx, pptx, xlsx, pdf, etc..
 
-![PropertyFieldDocumentPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldDocumentPicker.gif)
+![PropertyFieldDocumentPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldDocumentPicker.gif)
 
 ## How to use this custom field in your project
 
