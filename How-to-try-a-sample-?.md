@@ -1,4 +1,4 @@
-You can find here some Web Part examples that use the `sp-client-custom-field` library:
+``You can find here some Web Part examples that use the `sp-client-custom-field` library:
 
 # Sample web part included in this repo
 
@@ -15,8 +15,8 @@ station, you can consult the following tutorial: https://github.com/SharePoint/s
 
 # ArcText Web Part
 
-https://github.com/OlivierCC/spfx-arc-text
-This web part is an open source project on github and uses this library to set the layout options:
+This web part is an (open source project on github)[https://github.com/OlivierCC/spfx-arc-text] and uses this library to set the layout options:
+![ArcText](https://github.com/OlivierCC/spfx-arc-text/raw/master/assets/arctextoverview.gif)
 
 # 3D Carousel Web Part
 
