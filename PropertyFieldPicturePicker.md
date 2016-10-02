@@ -1,6 +1,6 @@
 This sample shows how to include a Picture Picker custom field in your client side web part for SPFx. This custom field will open a file browser to select a picture.
 
-![PropertyFieldPicturePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldPicturePicker.gif)
+![PropertyFieldPicturePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldPicturePicker.gif)
 
 ## How to use this custom field in your project
 
