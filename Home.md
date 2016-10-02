@@ -8,7 +8,7 @@ This kit includes Web Part property fields as **PropertyFieldDatePicker**, **Pro
 
 # Install this library
 
-To install this library is your project, execute this command in your WebPart's folder:
+To install this library is your project, open a command line and execute this command in your WebPart's folder:
 ```bash
 npm i --save sp-client-custom-fields
 ```
@@ -21,12 +21,17 @@ Open your file `'config/config.json'`, and add the following lines in the **exte
     "sp-client-custom-fields/strings": "../node_modules/sp-client-custom-fields/lib/loc/{locale}.js"
 }
 ```
-Execute gulp
+Execute gulp in the command line
 ```bash
 gulp
 ```
 
-You are now ready to use a custom property field in your web part. 
+You are now ready to use a custom property field in your web part. It's really easy to add a custom property field in your project, you can read any property documentation to view how to do that. For example, if you need to use the PropertyFieldDatePicker, you need to:
+1. Defines the import
+```
+import { PropertyFieldDatePicker } from 'sp-client-custom-fields/lib/PropertyFieldDatePicker';
+```
+
 
 # Overview
 
