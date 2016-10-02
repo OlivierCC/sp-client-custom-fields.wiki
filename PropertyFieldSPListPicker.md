@@ -1,0 +1,74 @@
+This sample shows how to include a SharePoint List Picker custom field in your client side web part for SPFx:
+
+![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldSPListPicker.gif)
+
+## How to use this custom field in your project
+
+To use this custom field in your solution, follow these steps :
+
+1) Include in your solution the `/controls` directory with the `PropertyFieldSPListPicker.ts` and `PropertyFieldSPListPickerHost.tsx` files
+
+2) In you web part file (for example `MyWebPart.ts`), import the custom field:
+```javascript
+import { PropertyFieldSPListPicker } from './controls/PropertyFieldSPListPicker';
+```
+
+3) In your web part constructor, bind the onPropertyChange method:
+```javascript
+this.onPropertyChange = this.onPropertyChange.bind(this);
+```
+
+4) Create a new property for your web part normally as a string.
+For this example, the property is called 'list':
+```javascript
+export interface ICustomFieldsWebPartWebPartProps {
+  list: string;
+}
+```
+
+5) Add a PropertyFieldSPListPicker in your Web Part properties to map on this property:
+```javascript
+protected get propertyPaneSettings(): IPropertyPaneSettings {
+    return {
+      pages: [
+        {
+          header: {
+            description: strings.PropertyPaneDescription
+          },
+          groups: [
+            {
+              groupName: strings.BasicGroupName,
+              groupFields: [
+                PropertyFieldSPListPicker('list', {
+                  label: strings.SPListFieldLabel,
+                  selectedList: this.properties.list,
+                  includeHidden: false,
+                  //baseTemplate: 109,
+                  orderBy: PropertyFieldSPListPickerOrderBy.Title,
+                  onPropertyChange: this.onPropertyChange,
+                  context: this.context
+                })
+              ]
+            }
+          ]
+        }
+      ]
+    };
+```
+
+### About the PropertyFieldSPListPicker properties
+
+With the PropertyFieldSPListPicker you can define the following properties:
+* **label** (mandatory): Defines the label displayed on top of the SPListPicker control
+* **selectedList** (optional): Defines the selected list by default
+* **includeHidden** (optional): Defines if you want be able to select hidden lists or not
+* **baseTemplate** (optional): Defines the type of list to select (for example to filter only on document libraries, picture librairies, etc.). You must enter the kind number, for example 109 for picture libs. You can find a complete list of BaseTemplates here : https://msdn.microsoft.com/fr-fr/library/microsoft.sharepoint.splisttemplatetype.aspx
+* **orderBy** (optional): Defines how to sort the list. The value can be PropertyFieldSPListPickerOrderBy.Title or PropertyFieldSPListPickerOrderBy.Id
+* **context** (mandatory): Defines the webpart context, you should use this.context
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+
+### Known limitations
+
+This custom field has the following limitations :
+* In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new value
+* While loading lists, the dropdown control is empty and there are no messages
