@@ -1,6 +1,6 @@
 This sample shows how to include a PeoplePicker custom field in your client side web part for SPFx:
 
-![PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldPeoplePicker.gif)
+![PropertyFieldPeoplePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldPeoplePicker.gif)
 
 ## How to use this custom field in your project
 
