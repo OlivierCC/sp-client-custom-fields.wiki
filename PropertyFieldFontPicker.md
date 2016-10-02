@@ -1,6 +1,6 @@
 This sample shows how to include a Font Picker custom field in your client side web part for SPFx:
 
-![PropertyFieldFontPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldFontPicker.gif)
+![PropertyFieldFontPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldFontPicker.gif)
 
 ## How to use this custom field in your project
 
