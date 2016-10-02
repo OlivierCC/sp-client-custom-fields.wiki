@@ -11,11 +11,25 @@ https://contoso.sharepoint.com/sites/devcenter/_api/lists(guid'b6e45094-3bf6-445
 
 To use this custom field in your solution, follow these steps :
 
-1) Include in your solution the `/controls` directory with the `PropertyFieldSPListQuery.ts` and `PropertyFieldSPListQueryHost.tsx` files
+1) If the `sp-client-custom-field` module is not yet installed in your Web Part project, follow the steps bellow or go to the step number 2:
+
+Open a command line and execute this command in your WebPart's folder:
+```bash
+npm i --save sp-client-custom-fields
+```
+Open your file `'config/config.json'`, and add the following lines in the **externals** and in the **localizedResources** sections:
+```
+"externals": {
+   "sp-client-custom-fields": "node_modules/sp-client-custom-fields/dist/sp-client-custom-fields.bundle.js"
+}
+"localizedResources": {
+    "sp-client-custom-fields/strings": "../node_modules/sp-client-custom-fields/lib/loc/{locale}.js"
+}
+```
 
 2) In you web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
-import { PropertyFieldSPListQuery } from './controls/PropertyFieldSPListQuery';
+import { PropertyFieldSPListQuery } from 'sp-client-custom-fields/lib/PropertyFieldSPListQuery';
 ```
 
 3) In your web part constructor, bind the onPropertyChange method:
@@ -63,17 +77,6 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
         }
       ]
     };
-```
-6) Add the PropertyFieldSPListQuery labels to your localization files. This is to add to your solution the
-localized labels. To do that include the labels definitions to your files called
-`src/webparts/yourwebpart/loc/mystrings.d.ts` and `src/webparts/yourwebpart/loc/en-us.js` (or any other langage).
-You can find the complete list of labels to add in the sample files
-[mystrings.d.ts](./src/webparts/customFieldsWebPart/loc/mystrings.d.ts) and
-[en-us.js](./src/webparts/customFieldsWebPart/loc/en-us.js) of this sample.
-Open the file `src/webparts/yourwebpart/controls/PropertyFieldSPListQuery.ts` and modify
-in the following line with the right localization module's name of your solution:
-```javascript
-import * as strings from 'customFieldsWebPartStrings';
 ```
 
 ### About the PropertyFieldSPListQuery properties
