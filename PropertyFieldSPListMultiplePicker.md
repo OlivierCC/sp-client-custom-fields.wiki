@@ -1,4 +1,4 @@
-This sample shows how to include a SharePoint List Picker custom field in your client side web part for SPFx:
+This control insert a SharePoint List Picker property field in your client side web part for SPFx:
 
 ![PropertyFieldSPListMultiplePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldSPListMultiplePicker.gif)
 
