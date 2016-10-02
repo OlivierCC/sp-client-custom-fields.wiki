@@ -1,6 +1,6 @@
 This sample shows how to include a DatePicker custom field in your client side web part for SPFx:
 
-![PropertyFieldDatePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldDatePicker.gif)
+![PropertyFieldDatePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldDatePicker.gif)
 
 ## How to use this custom field in your project
 
