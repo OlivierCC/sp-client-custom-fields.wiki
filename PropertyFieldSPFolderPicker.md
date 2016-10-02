@@ -63,16 +63,6 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
       ]
     };
 ```
-6) Add the PropertyFieldSPFolderPickerlabels to your localization files. To do that include the labels definitions to your files called
-`src/webparts/yourwebpart/loc/mystrings.d.ts` and `src/webparts/yourwebpart/loc/en-us.js` (or any other langage).
-You can find the complete list of labels to add in the sample files
-[mystrings.d.ts](./src/webparts/customFieldsWebPart/loc/mystrings.d.ts) and
-[en-us.js](./src/webparts/customFieldsWebPart/loc/en-us.js) of this sample.
-Open the file `src/webparts/yourwebpart/controls/PropertyFieldSPFolderPicker.ts` and modify
-in the following line with the right localization module's name of your solution:
-```javascript
-import * as strings from 'customFieldsWebPartStrings';
-```
 
 ## About the PropertyFieldSPFolderPicker properties
 
