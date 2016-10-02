@@ -1,4 +1,4 @@
-This sample shows how to include a SharePoint Folder Picker custom field in your client side web part for SPFx:
+This control insert a SharePoint Folder Picker property field in your client side web part for SPFx:
 
 ![PropertyFieldSPFolderPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldSPFolderPicker.gif)
 
