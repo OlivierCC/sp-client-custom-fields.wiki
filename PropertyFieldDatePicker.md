@@ -1,4 +1,4 @@
-This sample shows how to include a DatePicker custom field in your client side web part for SPFx:
+This control insert a DatePicker property field in your client side web part for SPFx:
 
 ![PropertyFieldDatePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldDatePicker.gif)
 
