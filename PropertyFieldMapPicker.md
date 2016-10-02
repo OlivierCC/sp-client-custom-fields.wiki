@@ -1,0 +1,67 @@
+This sample shows how to include a Map Picker custom field in your client side web part for SPFx. With this field, you can edit a point with a longitude and a latittude input control. You can also Click on a globe button to get the current user location. You can also preview the selected location with a map preview provided by Bing Map. This sample uses [react-cartographer](https://github.com/yahoo/react-cartographer) to display the map.
+
+![PropertyFieldMapPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldMapPicker.gif)
+
+## How to use this custom field in your project
+
+To use this custom field in your solution, follow these steps :
+
+1) Include in your solution the `/controls` directory with the `PropertyFieldMapPicker.ts` and `PropertyFieldMapPickerHost.tsx` files
+
+2) In you web part file (for example `MyWebPart.ts`), import the custom field:
+```javascript
+import { PropertyFieldMapPicker } from './controls/PropertyFieldMapPicker';
+```
+
+3) In your web part constructor, bind the onPropertyChange method:
+```javascript
+this.onPropertyChange = this.onPropertyChange.bind(this);
+```
+
+4) Create a new property for your web part normally as a string.
+For this example, the property is called 'color':
+```javascript
+export interface ICustomFieldsWebPartWebPartProps {
+  geolocation: string;
+}
+```
+
+5) Add a PropertyFieldPassword in your Web Part properties to map on this property:
+```javascript
+protected get propertyPaneSettings(): IPropertyPaneSettings {
+    return {
+      pages: [
+        {
+          header: {
+            description: strings.PropertyPaneDescription
+          },
+          groups: [
+            {
+              groupName: strings.BasicGroupName,
+              groupFields: [
+                PropertyFieldMapPicker('geolocation', {
+                  label: strings.GeoLocationFieldLabel,
+                  longitude: this.properties.geolocation != null ? this.properties.geolocation.substr(0, this.properties.geolocation.indexOf(",")) : '0',
+                  latitude: this.properties.geolocation != null ? this.properties.geolocation.substr(this.properties.geolocation.indexOf(",") + 1, this.properties.geolocation.length - this.properties.geolocation.indexOf(",")) : '0',
+                  onPropertyChange: this.onPropertyChange
+                })
+              ]
+            }
+          ]
+        }
+      ]
+    };
+```
+
+### About the PropertyFieldMapPicker properties
+
+With the PropertyFieldMapPicker you can define the following properties:
+* **label** (mandatory): Defines the label displayed on top of the Password control
+* **longitude** (optional): Defines the selected longitude by default
+* **latitude** (optional): Defines the selected latitude by default
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+
+### Known limitations
+
+This custom field has the following limitations :
+* In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new value
