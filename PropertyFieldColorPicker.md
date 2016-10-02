@@ -1,6 +1,6 @@
 This sample shows how to include a Color Picker custom field in your client side web part for SPFx:
 
-![PropertyFieldColorPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldColorPicker.gif)
+![PropertyFieldColorPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldColorPicker.gif)
 
 ## How to use this custom field in your project
 
