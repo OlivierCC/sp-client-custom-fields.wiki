@@ -15,6 +15,7 @@ station, you can consult the following tutorial: https://github.com/SharePoint/s
 
 # ArcText Web Part
 
+https://github.com/OlivierCC/spfx-arc-text
 This web part is an open source project on github and uses this library to set the layout options:
 
 # 3D Carousel Web Part
