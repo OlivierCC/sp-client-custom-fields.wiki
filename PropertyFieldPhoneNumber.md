@@ -1,4 +1,4 @@
-This sample shows how to include a PhoneNumber custom field in your client side web part for SPFx. This control shows a masked input control based on phone number format and controls the input value. 
+This control insert a PhoneNumber property field in your client side web part for SPFx. This control shows a masked input control based on phone number format and controls the input value. 
 
 ![PropertyFieldPhoneNumber](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldPhoneNumber.gif)
 
