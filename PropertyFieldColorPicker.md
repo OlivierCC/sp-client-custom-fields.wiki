@@ -6,7 +6,7 @@ This sample shows how to include a Color Picker custom field in your client side
 
 To use this custom field in your solution, follow these steps :
 
-1) If the sp-client-custom-field module is not yet installed in your Web Part project, follow the steps bellow or go to the step number 2:
+1) If the `sp-client-custom-field` module is not yet installed in your Web Part project, follow the steps bellow or go to the step number 2:
 
 Open a command line and execute this command in your WebPart's folder:
 ```bash
