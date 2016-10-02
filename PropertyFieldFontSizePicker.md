@@ -6,11 +6,25 @@ This sample shows how to include a Font Size Picker custom field in your client 
 
 To use this custom field in your solution, follow these steps :
 
-1) Include in your solution the `/controls` directory with the `PropertyFieldFontSizePicker.ts` and `PropertyFieldFontSizePickerHost.tsx` files
+1) If the `sp-client-custom-field` module is not yet installed in your Web Part project, follow the steps bellow or go to the step number 2:
+
+Open a command line and execute this command in your WebPart's folder:
+```bash
+npm i --save sp-client-custom-fields
+```
+Open your file `'config/config.json'`, and add the following lines in the **externals** and in the **localizedResources** sections:
+```
+"externals": {
+   "sp-client-custom-fields": "node_modules/sp-client-custom-fields/dist/sp-client-custom-fields.bundle.js"
+}
+"localizedResources": {
+    "sp-client-custom-fields/strings": "../node_modules/sp-client-custom-fields/lib/loc/{locale}.js"
+}
+```
 
 2) In you web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
-import { PropertyFieldFontSizePicker } from './controls/PropertyFieldFontSizePicker';
+import { PropertyFieldFontSizePicker } from 'sp-client-custom-fields/lib/PropertyFieldFontSizePicker';
 ```
 
 3) In your web part constructor, bind the onPropertyChange method:
