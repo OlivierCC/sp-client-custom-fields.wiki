@@ -1,4 +1,4 @@
-This control insert a PeoplePicker custom field in your client side web part for SPFx:
+This control insert a PeoplePicker property field in your client side web part for SPFx:
 
 ![PropertyFieldPeoplePicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldPeoplePicker.gif)
 
