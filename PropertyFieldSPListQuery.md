@@ -1,6 +1,6 @@
 This sample shows how to include a SharePoint List Query custom field in your client side web part for SPFx. The goal of this field is to have a visual editor to build a SharePoint REST query over a list. The user can choose the list, the order by column, add filters, etc. and the custome field will build a REST and read-to-use web query URL that you can use to get the list items and display it.
 
-![PropertyFieldSPListQuery](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldSPListQuery.gif)
+![PropertyFieldSPListQuery](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldSPListQuery.gif)
 
 This field returns REST Query as for example:
 ```javascript
