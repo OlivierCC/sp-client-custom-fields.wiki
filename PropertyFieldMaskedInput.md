@@ -1,6 +1,6 @@
 This sample shows how to include a Masked Input based on a regexp custom field in your client side web part for SPFx. This control shows a masked input control based on phone number format and controls the input value. 
 
-![PropertyFieldMaskedInput](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyMaskedInput.gif)
+![PropertyFieldMaskedInput](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyMaskedInput.gif)
 
 ## How to use this custom field in your project
 
