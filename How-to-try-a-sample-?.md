@@ -12,3 +12,12 @@ gulp serve
 ```
 If you need more information about to develop SharePoint Framework client side web part, deploy and test it on your workbench
 station, you can consult the following tutorial: https://github.com/SharePoint/sp-dev-docs/wiki/Setup-SharePoint-Tenant
+
+# ArcText Web Part
+
+This web part is an open source project on github and uses this library to set the layout options:
+
+# 3D Carousel Web Part
+
+This web part is an open source project on github and uses this library to set the input items:
+
