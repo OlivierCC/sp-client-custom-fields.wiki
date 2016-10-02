@@ -1,1 +1,14 @@
-** **
+You can find here some Web Part examples that use the `sp-client-custom-field` library:
+
+# Sample web part included in this repo
+
+You can use a complete demo web part included in this repository. To test it, execute the following commands:
+
+```bash
+git clone the repo
+npm i
+tsd install
+gulp serve
+```
+If you need more information about to develop SharePoint Framework client side web part, deploy and test it on your workbench
+station, you can consult the following tutorial: https://github.com/SharePoint/sp-dev-docs/wiki/Setup-SharePoint-Tenant
