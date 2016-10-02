@@ -1,4 +1,4 @@
-This sample shows how to include a Display Mode custom field in your client side web part for SPFx:
+This control insert a Display Mode property field in your client side web part for SPFx:
 
 ![PropertyFieldDisplayMode](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldDisplayMode.gif)
 
