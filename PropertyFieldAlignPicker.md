@@ -1,1 +1,79 @@
-** in progress **
+This control insert a Align Picker property field in your client side web part for SPFx:
+
+![PropertyFieldAlignPicker](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldAlignPicker.gif)
+
+## How to use this custom field in your project
+
+To use this custom field in your solution, follow these steps :
+
+1) If the `sp-client-custom-field` module is not yet installed in your Web Part project, follow the steps bellow or go to the step number 2:
+
+Open a command line and execute this command in your WebPart's folder:
+```bash
+npm i --save sp-client-custom-fields
+```
+Open your file `'config/config.json'`, and add the following lines in the **externals** and in the **localizedResources** sections:
+```
+"externals": {
+   "sp-client-custom-fields": "node_modules/sp-client-custom-fields/dist/sp-client-custom-fields.bundle.js"
+}
+"localizedResources": {
+    "sp-client-custom-fields/strings": "../node_modules/sp-client-custom-fields/lib/loc/{locale}.js"
+}
+```
+
+2) In you web part file (for example `MyWebPart.ts`), import the custom field:
+```javascript
+import { PropertyFieldAlignPicker } from 'sp-client-custom-fields/lib/PropertyFieldAlignPicker';
+```
+
+3) In your web part constructor, bind the onPropertyChange method:
+```javascript
+this.onPropertyChange = this.onPropertyChange.bind(this);
+```
+
+4) Create a new property for your web part normally as a string.
+For this example, the property is called 'align':
+```javascript
+export interface ICustomFieldsWebPartWebPartProps {
+  align: string;
+}
+```
+
+5) Add a PropertyFieldAlignPicker in your Web Part properties to map on this property:
+```javascript
+protected get propertyPaneSettings(): IPropertyPaneSettings {
+    return {
+      pages: [
+        {
+          header: {
+            description: strings.PropertyPaneDescription
+          },
+          groups: [
+            {
+              groupName: strings.BasicGroupName,
+              groupFields: [
+                PropertyFieldAlignPicker('align', {
+                  label: strings.AlignFieldLabel,
+                  initialValue: this.properties.align,
+                  onPropertyChange: this.onPropertyChange
+                })
+              ]
+            }
+          ]
+        }
+      ]
+    };
+```
+
+### About the PropertyFieldAlignPicker properties
+
+With the PropertyFieldAlignPicker you can define the following properties:
+* **label** (mandatory): Defines the label displayed on top of the Password control
+* **initialValue** (optional): Defines the selected mode by default
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+
+### Known limitations
+
+This custom field has the following limitations :
+* In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new value
