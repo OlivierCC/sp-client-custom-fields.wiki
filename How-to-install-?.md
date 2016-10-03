@@ -58,3 +58,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
     };
 ```
 
+#How to update ?
+
+To update the `sp-client-custom-fields`, you can execute the following command:
+```
+npm update sp-client-custom-fields
+```
