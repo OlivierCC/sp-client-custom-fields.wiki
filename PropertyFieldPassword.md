@@ -33,7 +33,7 @@ this.onPropertyChange = this.onPropertyChange.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
-For this example, the property is called 'color':
+For this example, the property is called 'password':
 ```javascript
 export interface ICustomFieldsWebPartWebPartProps {
   password: string;
