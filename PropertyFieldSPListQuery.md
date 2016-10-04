@@ -29,7 +29,7 @@ Open your file `'config/config.json'`, and add the following lines in the **exte
 
 2) In you web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
-import { PropertyFieldSPListQuery } from 'sp-client-custom-fields/lib/PropertyFieldSPListQuery';
+import { PropertyFieldSPListQuery, PropertyFieldSPListQueryOrderBy } from 'sp-client-custom-fields/lib/PropertyFieldSPListQuery';
 ```
 
 3) In your web part constructor, bind the onPropertyChange method:
