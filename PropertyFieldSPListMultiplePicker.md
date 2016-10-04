@@ -24,7 +24,7 @@ Open your file `'config/config.json'`, and add the following lines in the **exte
 
 2) In you web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
-import { PropertyFieldSPListMultiplePicker } from 'sp-client-custom-fields/lib/PropertyFieldSPListMultiplePicker';
+import { PropertyFieldSPListMultiplePicker, PropertyFieldSPListPickerOrderBy } from 'sp-client-custom-fields/lib/PropertyFieldSPListMultiplePicker';
 ```
 
 3) In your web part constructor, bind the onPropertyChange method:
