@@ -79,15 +79,23 @@ With the PropertyFieldRichTextBoxyou can define the following properties:
 * **minHeight** (optional): Defines the min height in pixels 
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
-### Sample modes with Inline = false
-
-Basic
+### Mode = Basic & Inline = false
 ![BasicClassic](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxBasicClassic.png)
 
-Standard
+### Mode = Standard & Inline = false
+![StandardClassic](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxStandardClassic.png)
 
-Full
+### Mode = Full & Inline = false
+![FullClassic](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxFullClassic.png)
 
+### Mode = Basic & Inline = true
+![BasicInline](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxBasicInline.png)
+
+### Mode = Standard & Inline = true
+![StandardInline](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxStandardInline.png)
+
+### Mode = Full & Inline = true
+![FullInline](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxFullInline.png)
 
 ### Known limitations
 
