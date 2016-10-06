@@ -2,6 +2,7 @@
 
 Date | Description |  Owner
 ------------ | ----------- | -----------
+10-06-2016  | 1.0.0 release - RichTextBox custom field added | @OlivierC
 10-04-2016  | 0.9.9 release - Drop down select custom field added | @OlivierC
 10-03-2016  | 0.9.8 npm package release - Align Picker custom field added | @OlivierC
 10-02-2016  | 0.9.7 npm package release | @OlivierC
