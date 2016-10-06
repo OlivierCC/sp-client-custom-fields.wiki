@@ -74,7 +74,20 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 With the PropertyFieldRichTextBoxyou can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **initialValue** (optional): Defines the selected password by default
+* **mode** (optional): Defines the size of the toolbar and the number of toolbar icons available. The value can be 'basic' or 'standard' or 'full'
+* **inline** (optional): Defines if the editor must appears on top of the textarea or over the textarea. View bellow the sample renders 
+* **minHeight** (optional): Defines the min height in pixels 
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+
+### Sample modes with Inline = false
+
+Basic
+![BasicClassic](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewBasicClassic.png)
+
+Standard
+
+Full
+
 
 ### Known limitations
 
