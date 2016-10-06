@@ -1,4 +1,4 @@
-This control insert a Rich Text Box property field in your client side web part for SPFx. You can edit the text as an HTML Editor with WYSIWYG features. This custom field is based on [FCKEditor](http://ckeditor.com/).
+This control insert a Rich Text Box property field in your client side web part for SPFx. You can edit the text as an HTML Editor with WYSIWYG features. This custom field used the JavaScript plugin [FCKEditor](http://ckeditor.com/).
 
 ![PropertyFieldRichTextBox](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldRichTextBox.gif)
 
