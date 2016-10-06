@@ -82,7 +82,7 @@ With the PropertyFieldRichTextBoxyou can define the following properties:
 ### Sample modes with Inline = false
 
 Basic
-![BasicClassic](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewBasicClassic.png)
+![BasicClassic](/OlivierCC/sp-client-custom-fields/raw/master/assets/OverviewRichTextBoxBasicClassic.png)
 
 Standard
 
