@@ -8,9 +8,9 @@ This kit includes Web Part property fields as **PropertyFieldDatePicker**, **Pro
 
 Now available in more than 16 languages as: English, French, Arabic, German, Chinese, Danish, Spanish, Finnish, Hindi, Italian, Japanese, Norwegian, Dutch, Portuguese, Russian, Swedish.
 
-![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Logo.png)
-
 **Current stable version: 1.0.3** - [Release note](https://github.com/OlivierCC/sp-client-custom-fields/wiki/Logs-&-Updates)
+
+![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Logo.png)
 
 # How to install & use
 
