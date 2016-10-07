@@ -34,7 +34,7 @@ gulp
 
 # Overview
 
-![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Overview.gif)
+![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Logo.png)
 
 # Custom fields documentation
 
