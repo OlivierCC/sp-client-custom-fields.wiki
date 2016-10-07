@@ -2,7 +2,9 @@
 
 Date | Description |  Owner
 ------------ | ----------- | -----------
-10-07-2016  | 1.0.1 release - 14 localization files included | @OlivierC
+10-07-2016  | 1.0.3 release - Slider Range custom field added | @OlivierC
+10-07-2016  | 1.0.2 release - Bug fix | @OlivierC
+10-07-2016  | 1.0.1 release - 16 localization files included | @OlivierC
 10-06-2016  | 1.0.0 release - RichTextBox custom field added | @OlivierC
 10-04-2016  | 0.9.9 release - Drop down select custom field added | @OlivierC
 10-03-2016  | 0.9.8 npm package release - Align Picker custom field added | @OlivierC
