@@ -1,6 +1,6 @@
 This control insert a Slider with Range property field in your client side web part for SPFx. This custom field used the range slider of the [jQuery UI framework](https://jqueryui.com/).
 
-![PropertyFieldSlideRange](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldSlideRange.gif)
+![PropertyFieldSliderRange](/OlivierCC/sp-client-custom-fields/raw/master/assets/PropertyFieldSliderRange.gif)
 
 ## How to use this custom field in your project
 
@@ -24,7 +24,7 @@ Open your file `'config/config.json'`, and add the following lines in the **exte
 
 2) In you web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
-import { PropertyFieldSlideRange } from 'sp-client-custom-fields/lib/PropertyFieldSlideRange';
+import { PropertyFieldSliderRange } from 'sp-client-custom-fields/lib/PropertyFieldSliderRange';
 ```
 
 3) In your web part constructor, bind the onPropertyChange method:
@@ -72,13 +72,13 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
     };
 ```
 
-### About the PropertyFieldSliderRangeproperties
+### About the PropertyFieldSliderRange properties
 
-With the PropertyFieldPassword you can define the following properties:
+With the PropertyFieldSliderRange you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **initialValue** (optional): Defines the selected password by default
 * **showValue** (optional): Disables the slider if set to true. Default is false.
-* **disabled** (optional): 
+* **disabled** (optional): Disables the slider if set to true. Default is false.
 * **min** (optional): The minimum value of the slider. Default is 0.
 * **max** (optional): The maximum value of the slider. Default is 100.
 * **step** (optional): Default 1 - Determines the size or amount of each interval or step the slider takes between the min and max. The full specified value range of the slider (max - min) should be evenly divisible by the step.
