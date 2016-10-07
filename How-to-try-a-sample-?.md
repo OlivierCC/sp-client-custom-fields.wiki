@@ -13,6 +13,8 @@ gulp serve
 If you need more information about to develop SharePoint Framework client side web part, deploy and test it on your workbench
 station, you can consult the following tutorial: https://github.com/SharePoint/sp-dev-docs/wiki/Setup-SharePoint-Tenant
 
+![Sample](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overview.gif)
+
 # SPFx 40 Fantastics Web Parts
 
 The open source project called [SPFx 40 Fantastics Web Parts](https://github.com/OlivierCC/spfx-40-fantastics) uses the sp-client-custom-fields lib to enhance the WP editing experience. You can find the following Web Parts inside this lib: 
