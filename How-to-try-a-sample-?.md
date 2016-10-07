@@ -13,7 +13,7 @@ gulp serve
 If you need more information about to develop SharePoint Framework client side web part, deploy and test it on your workbench
 station, you can consult the following tutorial: https://github.com/SharePoint/sp-dev-docs/wiki/Setup-SharePoint-Tenant
 
-![Sample](https://github.com/OlivierCC/spfx-client-custom-fields/blob/master/assets/overview.gif)
+![Sample](https://github.com/OlivierCC/sp-client-custom-fields/raw/master/assets/Overview.gif)
 
 # SPFx 40 Fantastics Web Parts
 
