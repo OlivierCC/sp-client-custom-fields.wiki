@@ -29,7 +29,7 @@ import { PropertyFieldFontSizePicker } from 'sp-client-custom-fields/lib/Propert
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -58,7 +58,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   usePixels: true,
                   preview: true,
                   initialValue: this.properties.fontSize,
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 }),
               ]
             }
