@@ -29,7 +29,7 @@ import { PropertyFieldSPListPicker, PropertyFieldSPListPickerOrderBy } from 'sp-
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -59,8 +59,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   includeHidden: false,
                   //baseTemplate: 109,
                   orderBy: PropertyFieldSPListPickerOrderBy.Title,
-                  onPropertyChange: this.onPropertyChange,
-                  context: this.context
+                  onPropertyChange: this.onPropertyChanged,
+                  context: this.context,
+                  properties: this.properties
                 })
               ]
             }
