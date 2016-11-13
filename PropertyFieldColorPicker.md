@@ -73,6 +73,7 @@ With the PropertyFieldColorPicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the control
 * **initialColor** (optional): Defines the selected color by default
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
