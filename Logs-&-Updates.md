@@ -2,6 +2,7 @@
 
 Date | Description |  Owner
 ------------ | ----------- | -----------
+11-13-2016  | 1.0.4 release - SharePoint Framework Drop 5 support + upgrade to Office UI Fabric 0.52 | @OlivierC
 10-07-2016  | 1.0.3 release - Slider Range custom field added | @OlivierC
 10-07-2016  | 1.0.2 release - Bug fix | @OlivierC
 10-07-2016  | 1.0.1 release - 16 localization files included | @OlivierC
