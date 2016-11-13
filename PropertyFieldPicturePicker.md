@@ -29,7 +29,7 @@ import { PropertyFieldPicturePicker} from 'sp-client-custom-fields/lib/PropertyF
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -56,8 +56,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                 PropertyFieldPicturePicker('picture', {
                   label: strings.PictureFieldLabel,
                   initialValue: this.properties.picture,
-                  onPropertyChange: this.onPropertyChange,
-                  context: this.context
+                  onPropertyChange: this.onPropertyChanged,
+                  context: this.context,
+                  properties: this.properties
                 })
               ]
             }
