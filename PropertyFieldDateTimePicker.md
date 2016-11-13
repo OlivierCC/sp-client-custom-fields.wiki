@@ -29,7 +29,7 @@ import { PropertyFieldDateTimePicker } from 'sp-client-custom-fields/lib/Propert
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 4) Create a new property for your web part normally of type string. For this example, the property is called 'dateTime'
 
@@ -49,7 +49,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                 PropertyFieldDateTimePicker('dateTime', {
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.dateTime,
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 })
               ]
             }
