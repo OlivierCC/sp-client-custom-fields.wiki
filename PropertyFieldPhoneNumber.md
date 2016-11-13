@@ -75,6 +75,7 @@ With the PropertyFieldPhoneNumber you can define the following properties:
 * **initialValue** (optional): Defines the selected password by default
 * **phoneNumberFormat** (mandatory): Defines the phone number format with a choice of different countries specific formats. 
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
