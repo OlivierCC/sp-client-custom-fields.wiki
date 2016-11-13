@@ -77,6 +77,7 @@ With the PropertyFieldFontSizePicker you can define the following properties:
 * **usePixels** (optional): Defines if the selected mode in by pixels ('12px') or labels ('x-small')
 * **preview** (optional): Defines if the control will render a classical dropdown list or an advanced list with Fonts preview. Default is true
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
