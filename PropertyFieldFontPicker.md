@@ -77,6 +77,7 @@ With the PropertyFieldFontPicker you can define the following properties:
 * **useSafeFont** (optional): Defines if the selected font must return a "web safe font" or only the selected font name. A web safe font is a font that you can use safety in CSS or HTML because it plans a complete font string. For example the 'Arial Black' font will return '"Arial Black","Arial Bold",Gadget,sans-serif'. Default is true
 * **previewFonts** (optional): Defines if the control will render a classical dropdown list or an advanced list with Fonts preview. Default is true
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
