@@ -66,6 +66,7 @@ With the PropertyFieldDateTimePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the DatePicker control
 * **initialDate** (optional): Defines the default value of the control. You should use the value of the mapped property of the WP property bag
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 * **formatDate** (optional): Sets a method used to format as you want your date property (see the sample bellow)
 
 If you want to define a specific Date format, you can define the formatDate function as follow:
@@ -90,7 +91,8 @@ If you want to define a specific Date format, you can define the formatDate func
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.dateTime,
                   formatDate: this.formatDateIso,
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 })
               ]
             }
