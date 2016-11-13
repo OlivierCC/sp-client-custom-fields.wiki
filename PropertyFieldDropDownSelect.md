@@ -83,6 +83,7 @@ With the PropertyFieldDropDownSelect you can define the following properties:
 * **initialValue** (optional): Defines the selected options by default
 * **options** (mandatory): Contains the list of options
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
