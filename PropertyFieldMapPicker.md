@@ -75,6 +75,7 @@ With the PropertyFieldMapPicker you can define the following properties:
 * **longitude** (optional): Defines the selected longitude by default
 * **latitude** (optional): Defines the selected latitude by default
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
