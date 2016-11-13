@@ -85,6 +85,7 @@ With the PropertyFieldSliderRange you can define the following properties:
 * **step** (optional): Default 1 - Determines the size or amount of each interval or step the slider takes between the min and max. The full specified value range of the slider (max - min) should be evenly divisible by the step.
 * **orientation** (optional): Determines whether the slider handles move horizontally (min on left, max on right) or vertically (min on bottom, max on top). Possible values: "horizontal", "vertical".
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
