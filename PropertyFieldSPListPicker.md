@@ -81,6 +81,7 @@ With the PropertyFieldSPListPicker you can define the following properties:
 * **orderBy** (optional): Defines how to sort the list. The value can be PropertyFieldSPListPickerOrderBy.Title or PropertyFieldSPListPickerOrderBy.Id
 * **context** (mandatory): Defines the webpart context, you should use this.context
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
 
