@@ -48,7 +48,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                 PropertyFieldDatePicker('date', {
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.date,
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChange,
+                  properties: this.properties
                 })
               ]
             }
