@@ -29,7 +29,7 @@ import { PropertyFieldSliderRange } from 'sp-client-custom-fields/lib/PropertyFi
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -56,7 +56,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                 PropertyFieldSliderRange('sliderRange', {
                   label: strings.SliderRangeFieldLabel,
                   initialValue: this.properties.sliderRange,
-                  onPropertyChange: this.onPropertyChange,
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties,
                   showValue: true,
                   disabled: false,
                   min: 0,
