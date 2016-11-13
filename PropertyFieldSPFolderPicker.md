@@ -29,7 +29,7 @@ import { PropertyFieldSPFolderPicker} from 'sp-client-custom-fields/lib/Property
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 4) Create a new property for your web part normally of type string. For this example, the property is called 'folder'
 
@@ -54,7 +54,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   initialFolder: this.properties.folder,
                   //baseFolder: '/sites/mysitesample/_catalogs',
                   context: this.context,
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 }),
               ]
             }
