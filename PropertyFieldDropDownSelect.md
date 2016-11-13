@@ -29,7 +29,7 @@ import { PropertyFieldDropDownSelect } from 'sp-client-custom-fields/lib/Propert
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string array.
@@ -65,7 +65,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                     {'key': 'Option7', 'text': 'Option 7'}
                   ],
                   initialValue: this.properties.dropDownSelect,
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 })
               ]
             }
