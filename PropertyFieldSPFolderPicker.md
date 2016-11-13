@@ -72,6 +72,7 @@ With the PropertyFieldSPFolderPicker you can define the following properties:
 * **initialFolder** (optional): Defines the default selected folder of the control. You should use the value of the mapped property of the WP property bag
 * **baseFolder** (optional): Defines the root folder for the control. By default, the root folder is the current web site folder. You can change this value to restrict the folder picker experience only on a specified folders hierarchy
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ## Known limitations
 
