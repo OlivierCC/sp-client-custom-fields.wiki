@@ -29,7 +29,7 @@ import { PropertyFieldPeoplePicker } from 'sp-client-custom-fields/lib/PropertyF
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a collection of IPropertyFieldPeople.
@@ -59,8 +59,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.PeopleFieldLabel,
                   initialData: this.properties.people,
                   allowDuplicate: true,
-                  onPropertyChange: this.onPropertyChange,
-                  context: this.context
+                  onPropertyChange: this.onPropertyChanged,
+                  context: this.context,
+                  properties: this.properties
                 })
               ]
             }
