@@ -29,7 +29,7 @@ import { PropertyFieldMaskedInput} from 'sp-client-custom-fields/lib/PropertyFie
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -59,7 +59,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   pattern: '\d{4} \d{4} \d{4} \d{4}',
                   placeholder: 'XXXX XXXX XXXX XXXX',
                   maxLength: '19',
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 })
               ]
             }
