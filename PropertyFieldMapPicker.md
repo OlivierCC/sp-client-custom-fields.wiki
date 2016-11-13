@@ -29,7 +29,7 @@ import { PropertyFieldMapPicker } from 'sp-client-custom-fields/lib/PropertyFiel
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChange = this.onPropertyChange.bind(this);
+this.onPropertyChanged = this.onPropertyChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -57,7 +57,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.GeoLocationFieldLabel,
                   longitude: this.properties.geolocation != null ? this.properties.geolocation.substr(0, this.properties.geolocation.indexOf(",")) : '0',
                   latitude: this.properties.geolocation != null ? this.properties.geolocation.substr(this.properties.geolocation.indexOf(",") + 1, this.properties.geolocation.length - this.properties.geolocation.indexOf(",")) : '0',
-                  onPropertyChange: this.onPropertyChange
+                  onPropertyChange: this.onPropertyChanged,
+                  properties: this.properties
                 })
               ]
             }
