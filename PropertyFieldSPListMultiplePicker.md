@@ -29,7 +29,7 @@ import { PropertyFieldSPListMultiplePicker, PropertyFieldSPListPickerOrderBy } f
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a collection of strings.
@@ -59,7 +59,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   includeHidden: false,
                   //baseTemplate: 109,
                   orderBy: PropertyFieldSPListPickerOrderBy.Title,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   context: this.context,
                   properties: this.properties
                 })
@@ -80,7 +80,7 @@ With the PropertyFieldSPListMultiplePicker you can define the following properti
 * **baseTemplate** (optional): Defines the type of list to select (for example to filter only on document libraries, picture librairies, etc.). You must enter the kind number, for example 109 for picture libs. You can find a complete list of BaseTemplates here : https://msdn.microsoft.com/fr-fr/library/microsoft.sharepoint.splisttemplatetype.aspx
 * **orderBy** (optional): Defines how to sort the list. The value can be PropertyFieldSPListPickerOrderBy.Title or PropertyFieldSPListPickerOrderBy.Id
 * **context** (mandatory): Defines the webpart context, you should use this.context
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
