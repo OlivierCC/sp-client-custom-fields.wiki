@@ -29,7 +29,7 @@ import { PropertyFieldFontPicker} from 'sp-client-custom-fields/lib/PropertyFiel
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -58,7 +58,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   useSafeFont: true,
                   previewFonts: true,
                   initialValue: this.properties.font,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties
                 }),
               ]
@@ -76,7 +76,7 @@ With the PropertyFieldFontPicker you can define the following properties:
 * **initialValue** (optional): Defines the selected font by default
 * **useSafeFont** (optional): Defines if the selected font must return a "web safe font" or only the selected font name. A web safe font is a font that you can use safety in CSS or HTML because it plans a complete font string. For example the 'Arial Black' font will return '"Arial Black","Arial Bold",Gadget,sans-serif'. Default is true
 * **previewFonts** (optional): Defines if the control will render a classical dropdown list or an advanced list with Fonts preview. Default is true
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
