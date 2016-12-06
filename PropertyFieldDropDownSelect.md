@@ -29,7 +29,7 @@ import { PropertyFieldDropDownSelect } from 'sp-client-custom-fields/lib/Propert
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string array.
@@ -65,7 +65,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                     {'key': 'Option7', 'text': 'Option 7'}
                   ],
                   initialValue: this.properties.dropDownSelect,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties
                 })
               ]
@@ -82,7 +82,7 @@ With the PropertyFieldDropDownSelect you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **initialValue** (optional): Defines the selected options by default
 * **options** (mandatory): Contains the list of options
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
