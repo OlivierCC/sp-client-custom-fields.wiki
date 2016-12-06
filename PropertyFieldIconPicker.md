@@ -29,7 +29,7 @@ import { PropertyFieldIconPicker } from 'sp-client-custom-fields/lib/PropertyFie
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -57,7 +57,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.IconFieldLabel,
                   initialValue: this.properties.icon,
                   orderAlphabetical: true,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties
                 })
               ]
@@ -75,7 +75,7 @@ With the PropertyFieldIconPicker you can define the following properties:
 * **initialValue** (optional): Defines the selected icon by default
 * **orderAlphabetical** (optional): Defines if the icons are ordered alphabetically or not
 * **preview** (optional): Defines if the control will render a classical dropdown list or an advanced list with Icons preview. Default is true
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ### Known limitations
