@@ -29,7 +29,7 @@ import { PropertyFieldCustomList } from 'sp-client-custom-fields/lib/PropertyFie
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
@@ -79,7 +79,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                     { title: 'Folder', required: false, type: CustomListFieldType.folder, hidden: true }
                     */
                   ],
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties,
                   context: this.context
                 })
@@ -97,7 +97,7 @@ With the PropertyFieldCustomList you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **value** (optional): Defines the selected value by default
 * **headerText** (mandatory): Defines the popin title 
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 * **fields** (mandatory): Defines the fields of the list. 
 
