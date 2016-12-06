@@ -29,7 +29,7 @@ import { PropertyFieldSPFolderPicker} from 'sp-client-custom-fields/lib/Property
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 4) Create a new property for your web part normally of type string. For this example, the property is called 'folder'
 
@@ -54,7 +54,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   initialFolder: this.properties.folder,
                   //baseFolder: '/sites/mysitesample/_catalogs',
                   context: this.context,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties
                 }),
               ]
@@ -71,7 +71,7 @@ With the PropertyFieldSPFolderPicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the control
 * **initialFolder** (optional): Defines the default selected folder of the control. You should use the value of the mapped property of the WP property bag
 * **baseFolder** (optional): Defines the root folder for the control. By default, the root folder is the current web site folder. You can change this value to restrict the folder picker experience only on a specified folders hierarchy
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 
 ## Known limitations
