@@ -29,7 +29,7 @@ import { PropertyFieldDatePicker } from 'sp-client-custom-fields/lib/PropertyFie
 
 3) In your web part constructor, bind the onPropertyChange method:
 ```javascript
-this.onPropertyChanged = this.onPropertyChanged.bind(this);
+this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 4) Create a new property for your web part normally of type string. For this example, the property is called 'date'
 
@@ -49,7 +49,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                 PropertyFieldDatePicker('date', {
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.date,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties
                 })
               ]
@@ -65,7 +65,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 With the PropertyFieldDatePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the DatePicker control
 * **initialDate** (optional): Defines the default value of the control. You should use the value of the mapped property of the WP property bag
-* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+* **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 * **formatDate** (optional): Sets a method used to format as you want your date property (see the sample bellow)
 
@@ -91,7 +91,7 @@ If you want to define a specific Date format, you can define the formatDate func
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.date2,
                   formatDate: this.formatDateIso,
-                  onPropertyChange: this.onPropertyChanged,
+                  onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties
                 })
               ]
