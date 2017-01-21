@@ -8,11 +8,11 @@ This kit includes Web Part property fields as **PropertyFieldDatePicker**, **Pro
 
 Now available in more than **16 languages** as: English, French, Arabic, German, Chinese, Danish, Spanish, Finnish, Hindi, Italian, Japanese, Norwegian, Dutch, Portuguese, Russian, Swedish.
 
-**Current stable version: 1.0.5** - [Release note](https://github.com/OlivierCC/sp-client-custom-fields/wiki/Logs-&-Updates)
+**Current stable version: 1.0.6** - [Release note](https://github.com/OlivierCC/sp-client-custom-fields/wiki/Logs-&-Updates)
 
-**Current SPFx Drop support** - [Drop 6](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes-Drop-6)
+**Current SPFx Drop support** - [RC0](https://github.com/SharePoint/sp-dev-docs/wiki/Release-Notes-RC0)
 
-![Overview](/OlivierCC/sp-client-custom-fields/raw/master/assets/Logo.png)
+![Overview](https://github.com/OlivierCC/sp-client-custom-fields/raw/master/assets/Logo.png)
 
 # How to install & use
 
