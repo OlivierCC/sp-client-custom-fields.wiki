@@ -2,8 +2,9 @@
 
 Date | Description |  Owner
 ------------ | ----------- | -----------
-01-23-2017 | 1.0.7 release - Fix PropertyFieldRichTextBox errors | @OlivierC
-01-21-2017  | 1.0.6 release - SharePoint Framework RC0 support | @OlivierC & big thanks to Daniel Zeller (@Crash753) for his help to RC0 update
+01-28-2017  | 1.0.8 release - disabled property added + bugs fix | @OlivierC
+01-23-2017  | 1.0.7 release - Fix PropertyFieldRichTextBox errors | @OlivierC
+01-21-2017  | 1.0.6 release - SharePoint Framework RC0 support | @OlivierC & Daniel Zeller (@Crash753)
 12-06-2016  | 1.0.5 release - SharePoint Framework Drop 6 support + improve accessibility | @OlivierC
 11-13-2016  | 1.0.4 release - SharePoint Framework Drop 5 support + upgrade to Office UI Fabric 0.52 | @OlivierC
 10-07-2016  | 1.0.3 release - Slider Range custom field added | @OlivierC
