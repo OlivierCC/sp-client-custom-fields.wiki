@@ -1,6 +1,6 @@
 #Updates Log
 
-Date | Description |  Owner
+Date | Description |  Contributors
 ------------ | ----------- | -----------
 01/28/2017  | 1.0.8 release - disabled property added + bugs fix | @OlivierC
 01/23/2017  | 1.0.7 release - Fix PropertyFieldRichTextBox errors | @OlivierC
