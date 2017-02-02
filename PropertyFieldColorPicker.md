@@ -57,7 +57,10 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.ColorFieldLabel,
                   initialColor: this.properties.color,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'colorFieldId'
                 })
               ]
             }
