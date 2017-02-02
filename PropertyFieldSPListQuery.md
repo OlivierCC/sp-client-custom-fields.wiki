@@ -70,7 +70,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   max: 50,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
                   context: this.context,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'spListQueryFieldId'
                 })
               ]
             }
