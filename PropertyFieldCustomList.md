@@ -81,7 +81,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   ],
                   onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties,
-                  context: this.context
+                  context: this.context,
+                  disabled: false,
+                  key: 'customListFieldId'
                 })
               ]
             }
