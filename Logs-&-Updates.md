@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+02/02/2017  | 1.0.9 release - onGetErrorMessage + deferredValidationTime properties added | @OlivierC
 01/28/2017  | 1.0.8 release - disabled property added + bugs fix | @OlivierC
 01/23/2017  | 1.0.7 release - Fix PropertyFieldRichTextBox errors | @OlivierC
 01/21/2017  | 1.0.6 release - SharePoint Framework RC0 support | @OlivierC & Daniel Zeller (@Crash753)
