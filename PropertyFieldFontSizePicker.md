@@ -59,7 +59,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   preview: true,
                   initialValue: this.properties.fontSize,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'fontSizeFieldId'
                 }),
               ]
             }
