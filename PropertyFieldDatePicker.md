@@ -50,7 +50,10 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.date,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'dateFieldId'
                 })
               ]
             }
