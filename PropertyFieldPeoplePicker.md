@@ -61,7 +61,10 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   allowDuplicate: true,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
                   context: this.context,
-                  properties: this.properties
+                  properties: this.properties,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'peopleFieldId'
                 })
               ]
             }
