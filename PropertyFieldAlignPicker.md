@@ -81,6 +81,7 @@ With the PropertyFieldAlignPicker you can define the following properties:
 * **disabled** (optional): Whether the property pane field is enabled or not.
 * **onGetErrorMessage** (optional): The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it
 * **deferredValidationTime** (optional): Custom Field will start to validate after users stop typing for `deferredValidationTime` milliseconds. Default value is 200.
+* **key** (mandatory):  An UNIQUE key indicates the identity of this control.
 
 ### Known limitations
 
