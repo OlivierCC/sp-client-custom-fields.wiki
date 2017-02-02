@@ -58,7 +58,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   initialValue: this.properties.icon,
                   orderAlphabetical: true,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'iconFieldId'
                 })
               ]
             }
