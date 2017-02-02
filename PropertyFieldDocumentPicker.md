@@ -58,7 +58,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   initialValue: this.properties.document,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
                   context: this.context,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'documentFieldId'
                 })
               ]
             }
