@@ -99,6 +99,8 @@ With the PropertyFieldCustomList you can define the following properties:
 * **headerText** (mandatory): Defines the popin title 
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
+* **disabled** (optional): Whether the property pane field is enabled or not.
+* **key** (mandatory):  An UNIQUE key indicates the identity of this control.
 * **fields** (mandatory): Defines the fields of the list. 
 
 Each field must have the following properties:
@@ -106,6 +108,7 @@ Each field must have the following properties:
 * **required**: Indicates if the field is mandatory in the forms
 * **type**: Defines the field's type (see bellow the available types list)
 * **hidden**: Indicates if the field appears in form, but not in the list view
+
 
 The field can have the following types :
 * `CustomListFieldType.string`: Classical textbox
