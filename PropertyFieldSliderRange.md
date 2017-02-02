@@ -86,6 +86,9 @@ With the PropertyFieldSliderRange you can define the following properties:
 * **orientation** (optional): Determines whether the slider handles move horizontally (min on left, max on right) or vertically (min on bottom, max on top). Possible values: "horizontal", "vertical".
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
+* **onGetErrorMessage** (optional): The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it
+* **deferredValidationTime** (optional): Custom Field will start to validate after users stop typing for `deferredValidationTime` milliseconds. Default value is 200.
+* **key** (mandatory):  An UNIQUE key indicates the identity of this control.
 
 ### Known limitations
 
