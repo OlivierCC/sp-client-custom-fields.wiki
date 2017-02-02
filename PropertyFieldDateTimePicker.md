@@ -67,6 +67,9 @@ With the PropertyFieldDateTimePicker you can define the following properties:
 * **initialDate** (optional): Defines the default value of the control. You should use the value of the mapped property of the WP property bag
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
+* **onGetErrorMessage** (optional): The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it
+* **deferredValidationTime** (optional): Custom Field will start to validate after users stop typing for `deferredValidationTime` milliseconds. Default value is 200.
+* **key** (mandatory):  An UNIQUE key indicates the identity of this control.
 * **formatDate** (optional): Sets a method used to format as you want your date property (see the sample bellow)
 
 If you want to define a specific Date format, you can define the formatDate function as follow:
