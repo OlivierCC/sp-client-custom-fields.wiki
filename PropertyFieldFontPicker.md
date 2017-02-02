@@ -59,7 +59,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   previewFonts: true,
                   initialValue: this.properties.font,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'fontFieldId'
                 }),
               ]
             }
