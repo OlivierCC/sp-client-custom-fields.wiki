@@ -57,7 +57,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.PasswordFieldLabel,
                   initialValue: this.properties.password,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'passwordFieldId'
                 })
               ]
             }
