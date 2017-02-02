@@ -61,7 +61,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   orderBy: PropertyFieldSPListPickerOrderBy.Title,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
                   context: this.context,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'listFieldId'
                 })
               ]
             }
