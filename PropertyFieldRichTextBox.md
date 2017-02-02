@@ -60,7 +60,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   minHeight: 100,
                   mode: 'basic', //'basic' or 'standard' or 'full'
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'richFieldId'
                 })
               ]
             }
