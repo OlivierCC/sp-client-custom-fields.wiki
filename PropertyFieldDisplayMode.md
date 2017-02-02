@@ -57,7 +57,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.DisplayModeFieldLabel,
                   initialValue: this.properties.displayMode,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'displayModeFieldId'
                 })
               ]
             }
