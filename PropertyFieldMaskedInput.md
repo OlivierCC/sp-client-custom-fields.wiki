@@ -60,7 +60,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   placeholder: 'XXXX XXXX XXXX XXXX',
                   maxLength: '19',
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'maskedFieldId'
                 })
               ]
             }
