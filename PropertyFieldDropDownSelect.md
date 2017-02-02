@@ -66,7 +66,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   ],
                   initialValue: this.properties.dropDownSelect,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'dropDownSelectFieldId'
                 })
               ]
             }
