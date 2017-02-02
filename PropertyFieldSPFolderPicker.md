@@ -55,7 +55,11 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   //baseFolder: '/sites/mysitesample/_catalogs',
                   context: this.context,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
-                  properties: this.properties
+                  properties: this.properties,
+                  disabled: false,
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'folderFieldId'
                 }),
               ]
             }
