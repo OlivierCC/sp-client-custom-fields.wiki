@@ -63,7 +63,10 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   min: 0,
                   max: 500,
                   step: 1,
-                  orientation: 'horizontal' //'horizontal' or 'vertical'
+                  orientation: 'horizontal' //'horizontal' or 'vertical',
+                  onGetErrorMessage: null,
+                  deferredValidationTime: 0,
+                  key: 'sliderRangeFieldId'
                 })
               ]
             }
