@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+02/04/2017  | 1.1.0 release - Document + Image pickers improvements (manual edition + management of file extensions) + bugs fix with SPListQuery picker | @OlivierC
 02/02/2017  | 1.0.9 release - onGetErrorMessage + deferredValidationTime properties added | @OlivierC
 01/28/2017  | 1.0.8 release - disabled property added + bugs fix | @OlivierC
 01/23/2017  | 1.0.7 release - Fix PropertyFieldRichTextBox errors | @OlivierC
