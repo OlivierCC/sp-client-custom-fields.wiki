@@ -60,6 +60,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   context: this.context,
                   properties: this.properties,
                   disabled: false,
+                  readOnly: true,
+                  previewImage: true,
+                  allowedFileExtensions: '.gif,.jpg,.jpeg,.bmp,.dib,.tif,.tiff,.ico,.png',
                   onGetErrorMessage: null,
                   deferredValidationTime: 0,
                   key: 'pictureFieldId'
@@ -80,6 +83,9 @@ With the PropertyFieldPicturePicker you can define the following properties:
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 * **disabled** (optional): Whether the property pane field is enabled or not.
+* **previewImage** (optional): Whether the image preview is enabled or not. Default is true.
+* **readOnly** (optional): Whether the image path can be edit manually or not. Default is true.
+* **allowedFileExtensions** (optional): Defines the file extensions allowed in the picker. You need to specifies all the extensions with a dot and to separate them with a comma without spaces. For example a good value is: `.gif,.png,.jpg`. The default value is `.gif,.jpg,.jpeg,.bmp,.dib,.tif,.tiff,.ico,.png`
 * **onGetErrorMessage** (optional): The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it
 * **deferredValidationTime** (optional): Custom Field will start to validate after users stop typing for `deferredValidationTime` milliseconds. Default value is 200.
 * **key** (mandatory):  An UNIQUE key indicates the identity of this control.
