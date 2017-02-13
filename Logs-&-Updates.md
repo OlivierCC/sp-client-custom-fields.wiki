@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+02/13/2017  | 1.1.3 release - DateTimePicker improvements to support seconds + 12-hours time convention | @OlivierC
 02/05/2017  | 1.1.2 release - bugs fix | @OlivierC
 02/05/2017  | 1.1.1 release - Dimension Picker added + new languages (Thai, Hungarian, Greek, Turkish) | @OlivierC
 02/04/2017  | 1.1.0 release - Document + Image pickers improvements (manual edition + management of file extensions) + bugs fix with SPListQuery picker | @OlivierC
