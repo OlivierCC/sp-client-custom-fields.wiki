@@ -24,7 +24,7 @@ Open your file `'config/config.json'`, and add the following lines in the **exte
 
 2) In you web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
-import { PropertyFieldDateTimePicker } from 'sp-client-custom-fields/lib/PropertyFieldDateTimePicker';
+import { PropertyFieldDateTimePicker, ITimeConvention } from 'sp-client-custom-fields/lib/PropertyFieldDateTimePicker';
 ```
 
 3) In your web part constructor, bind the onPropertyChange method:
@@ -49,6 +49,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                 PropertyFieldDateTimePicker('dateTime', {
                   label: strings.DateFieldLabel,
                   initialDate: this.properties.dateTime,
+                  timeConvention: ITimeConvention.Hours12,
                   onPropertyChange: this.onPropertyPaneFieldChanged,
                   properties: this.properties,
                   onGetErrorMessage: null,
@@ -68,6 +69,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 With the PropertyFieldDateTimePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the DatePicker control
 * **initialDate** (optional): Defines the default value of the control. You should use the value of the mapped property of the WP property bag
+* **timeConvention** (optional): Defines the time convention to use. The default value is the 24-hours clock convention. Values can be: `ITimeConvention.Hours12` (The 12-hour clock is a time convention in which the 24 hours of the day are divided into two periods: a.m. and p.m.) or `ITimeConvention.Hours24` (The 24-hour clock is the convention of time keeping in which the day runs from midnight to midnight and is divided into 24 hours, indicated by the hours passed since midnight, from 0 to 23)
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 * **onGetErrorMessage** (optional): The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it
