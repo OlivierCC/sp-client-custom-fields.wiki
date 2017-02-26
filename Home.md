@@ -1,10 +1,8 @@
-[![GitHub release](https://img.shields.io/github/release/qubyte/rubidium.svg)]()
-[![npm](https://img.shields.io/npm/l/express.svg)]()
-[![Travis](https://img.shields.io/travis/rust-lang/rust.svg)]()
-[![Github All Releases](https://img.shields.io/github/downloads/atom/atom/total.svg)]()
-
-
 # SPFx Custom Fields Library
+
+![release](https://img.shields.io/badge/release-v1.1.5-blue.svg)
+![npm](https://img.shields.io/badge/npm-sp--client--custom--field-orange.svg)
+![status](https://img.shields.io/badge/status-stable-green.svg)
 
 This library is a kit of **24+ components** to customize SPFx web parts custom fields, to make the **optimal experience to edit your Web Parts**.
 
