@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+03/03/2017  | 1.1.6 release - bugs fix | @OlivierC
 02/26/2017  | 1.1.5 release - upgrade to SPFx GA (v1.0.0.0) | @OlivierC
 02/21/2017  | 1.1.4 release - RichTextBox update with ckeditor 4.2 upgrade | @OlivierC
 02/13/2017  | 1.1.3 release - DateTimePicker improvements to support seconds + 12-hours time convention | @OlivierC
