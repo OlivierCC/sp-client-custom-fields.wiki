@@ -35,7 +35,7 @@ this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 
 5) Add a PropertyFieldDateTimePicker in your Web Part properties to map on this property:
 ```javascript
-protected get propertyPaneSettings(): IPropertyPaneSettings {
+protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
     return {
       pages: [
         {
