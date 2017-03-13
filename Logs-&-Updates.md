@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+03/13/2017  | 1.1.8 release - SortableList custom field added | @OlivierC
 03/04/2017  | 1.1.7 release - bugs fix | @OlivierC
 03/03/2017  | 1.1.6 release - bugs fix | @OlivierC
 02/26/2017  | 1.1.5 release - upgrade to SPFx GA (v1.0.0.0) | @OlivierC
