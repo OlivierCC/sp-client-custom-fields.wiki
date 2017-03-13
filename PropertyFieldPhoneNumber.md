@@ -42,7 +42,7 @@ export interface ICustomFieldsWebPartWebPartProps {
 
 5) Add a PropertyFieldPhoneNumber in your Web Part properties to map on this property:
 ```javascript
-protected get propertyPaneSettings(): IPropertyPaneSettings {
+protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
     return {
       pages: [
         {
