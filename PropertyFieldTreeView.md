@@ -146,7 +146,12 @@ protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
 
 With the PropertyFieldTreeView you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the control
-
+* **tree** (mandatory): Tree root nodes (see node definition bellow)
+* **selectedNodesIDs** (optional): Default selected nodes ids
+* **allowMultipleSelections** (optional): Defines if the user can select multiple nodes or not (default is `false')
+* **allowFoldersSelections** (optional): Defines if the user can select a folder or only leaf (default is `true`)
+* **nodesPaddingLeft** (optional): Defines the nodes padding left. Default value is `20` pixels
+* **checkboxEnabled** (optional): Defines if a checkbox is displayed with the item (default is `true`)
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyPaneFieldChanged method of your web part object
 * **properties** (mandatory): Defines the Web Part properties. You must always map this property to the properties collection of your Web Part object
 * **disabled** (optional): Whether the property pane field is enabled or not.
