@@ -159,6 +159,18 @@ With the PropertyFieldTreeView you can define the following properties:
 * **deferredValidationTime** (optional): Custom Field will start to validate after users stop typing for `deferredValidationTime` milliseconds. Default value is 200.
 * **key** (mandatory):  An UNIQUE key indicates the identity of this control.
 
+### Nodes properties
+
+A node in the tree is an object with the following properties:
+* **id** (mandatory): Node's ID (must be unique)
+* **label** (mandatory): Node's Label
+* **collapsed** (optional): Boolean to define if the node is collapsed or not (default is false)
+* **leaf** (optional): Boolean to define if the node is a leaf or not
+* **pictureUrl** (optional): Node's picture URL. Note: the image size will be always 18px x 18px.
+* **selectedPictureUrl** (optional): Node's picture URL used when the node is selected. If empty, the pictureUrl will be used. Note: the image size will be always 18px x 18px.
+* **expandedPictureUrl** (optional): Node's picutre URL used when the node is a folder and when the node is expanded. If empty, the pictureUrl will be used. Note: the image size will be always 18px x 18px.
+* **children** (optional): Array of child nodes
+
 ### Known limitations
 
 This custom field has the following limitations :
