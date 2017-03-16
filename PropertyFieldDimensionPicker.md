@@ -33,7 +33,7 @@ this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a collection of IPropertyFieldDimension.
-For this example, the property is called 'people':
+For this example, the property is called 'dimension':
 ```javascript
 import { IPropertyFieldDimension } from 'sp-client-custom-fields/lib/PropertyFieldDimensionPicker';
 
