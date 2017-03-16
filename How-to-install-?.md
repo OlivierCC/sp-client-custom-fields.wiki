@@ -1,4 +1,4 @@
-#How to install sp-client-custom-fields in your Web Part ?
+# How to install sp-client-custom-fields in your Web Part ?
 
 To install this library is your project, open a command line and execute this command in your WebPart's folder:
 ```bash
@@ -20,7 +20,7 @@ gulp
 
 **You are now ready to use a custom property field in your web part!** It's really easy to add a custom property field in your project, you can read any property documentation bellow to view how to do that.
 
-#How to use a custom property field ?
+# How to use a custom property field ?
 
 For example to use the DatePicker control, open your web part file (for example `MyWebPart.ts`), import the custom field:
 ```javascript
@@ -59,7 +59,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
     };
 ```
 
-#How to update ?
+# How to update ?
 
 To update the `sp-client-custom-fields`, you can execute the following command:
 ```
