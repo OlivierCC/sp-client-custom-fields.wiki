@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+03/16/2017  | 1.2.0 release - DropDownTreeView custom field added | @OlivierC
 03/15/2017  | 1.1.9 release - TreeView custom field added | @OlivierC
 03/13/2017  | 1.1.8 release - SortableList custom field added | @OlivierC
 03/04/2017  | 1.1.7 release - bugs fix | @OlivierC
