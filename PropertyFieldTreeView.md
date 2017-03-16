@@ -33,7 +33,7 @@ this.onPropertyPaneFieldChanged = this.onPropertyPaneFieldChanged.bind(this);
 ```
 
 4) Create a new property for your web part normally as a string.
-For this example, the property is called 'password':
+For this example, the property is called 'treeView':
 ```javascript
 export interface ICustomFieldsWebPartWebPartProps {
   treeView: string[];
