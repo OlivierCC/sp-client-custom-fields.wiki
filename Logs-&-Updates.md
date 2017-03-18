@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+03/18/2017  | 1.2.1 release - TagPicker custom field added | @OlivierC
 03/16/2017  | 1.2.0 release - DropDownTreeView custom field added | @OlivierC
 03/15/2017  | 1.1.9 release - TreeView custom field added | @OlivierC
 03/13/2017  | 1.1.8 release - SortableList custom field added | @OlivierC
