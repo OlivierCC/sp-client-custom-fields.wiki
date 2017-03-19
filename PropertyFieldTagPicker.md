@@ -42,7 +42,7 @@ export interface ICustomFieldsWebPartWebPartProps {
 }
 ```
 
-5) Add a PropertyFieldPassword in your Web Part properties to map on this property:
+5) Add a PropertyFieldTagPicker in your Web Part properties to map on this property:
 ```javascript
 protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
     return {
