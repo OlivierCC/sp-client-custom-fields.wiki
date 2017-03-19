@@ -2,6 +2,7 @@
 
 Date | Description |  Contributors
 ------------ | ----------- | -----------
+03/19/2017  | 1.2.3 release - Mini Color Picker custom field added | @OlivierC
 03/19/2017  | 1.2.2 release - StarRating custom field added | @OlivierC
 03/18/2017  | 1.2.1 release - TagPicker custom field added | @OlivierC
 03/16/2017  | 1.2.0 release - DropDownTreeView custom field added | @OlivierC
