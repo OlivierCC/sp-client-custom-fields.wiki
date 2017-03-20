@@ -34,7 +34,7 @@ Create a new property for your web part normally of type string. For this exampl
 
 Add a PropertyFieldDatePicker in your Web Part properties to map on this property:
 ```javascript
-protected get propertyPaneSettings(): IPropertyPaneSettings {
+protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
     return {
       pages: [
         {
