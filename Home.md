@@ -1,6 +1,3 @@
-
-# SPFx Custom Fields Library
-
 ![release](https://img.shields.io/badge/release-v1.2.4-blue.svg)
 ![npm](https://img.shields.io/badge/npm-sp--client--custom--fields-red.svg)
 ![status](https://img.shields.io/badge/status-stable-green.svg)
